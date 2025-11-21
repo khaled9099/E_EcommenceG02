@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>E.EcommenceG02.Web</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="7.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Infrastructure\E.EcommenceG02.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Core\E.EcommenceG02.Core.csproj" />
+    <ProjectReference Include="..\..\Domain\E.EcommenceG02.Domain.csproj" />
+    <ProjectReference Include="..\..\Services\E.EcommenceG02.Services.csproj" />
+  </ItemGroup>
+</Project>

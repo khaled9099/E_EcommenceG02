@@ -1,0 +1,1 @@
+Placeholder for EF migrations. Run 'dotnet ef migrations add InitialCreate' in the Infrastructure project to create real migrations.
